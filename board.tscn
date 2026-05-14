@@ -1,0 +1,616 @@
+[gd_scene load_steps=9 format=3 uid="uid://byiyr3rdyleba"]
+
+[ext_resource type="Script" path="res://board.gd" id="1_mg3pw"]
+[ext_resource type="Texture2D" uid="uid://tddmx8c15c4" path="res://PNG-cards-1.3/back.png" id="2_dop1n"]
+[ext_resource type="Script" path="res://deck.gd" id="3_h5wst"]
+[ext_resource type="Script" path="res://open_pile.gd" id="4_5rf5e"]
+[ext_resource type="Script" path="res://final_pile.gd" id="5_f7h13"]
+[ext_resource type="Script" path="res://game_pile.gd" id="5_igsfv"]
+[ext_resource type="Script" path="res://button.gd" id="6_ok30w"]
+[ext_resource type="Script" path="res://new_game_button.gd" id="7_s8ipe"]
+
+[node name="Board" type="Node2D"]
+script = ExtResource("1_mg3pw")
+
+[node name="deck" type="Sprite2D" parent="."]
+position = Vector2(90, 125)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_dop1n")
+script = ExtResource("3_h5wst")
+
+[node name="open_pile" type="Sprite2D" parent="."]
+position = Vector2(250, 125)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("4_5rf5e")
+
+[node name="heart_pile" type="Sprite2D" parent="."]
+position = Vector2(570, 125)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("5_f7h13")
+
+[node name="spade_pile" type="Sprite2D" parent="."]
+position = Vector2(730, 125)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("5_f7h13")
+
+[node name="diamond_pile" type="Sprite2D" parent="."]
+position = Vector2(890, 125)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("5_f7h13")
+
+[node name="club_pile" type="Sprite2D" parent="."]
+position = Vector2(1050, 125)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("5_f7h13")
+
+[node name="Button" type="Button" parent="."]
+offset_left = 1363.0
+offset_top = 124.0
+offset_right = 1371.0
+offset_bottom = 132.0
+script = ExtResource("6_ok30w")
+
+[node name="new_game_button" type="Button" parent="."]
+offset_left = 1370.0
+offset_top = 237.0
+offset_right = 1378.0
+offset_bottom = 245.0
+text = "NEW GAME"
+script = ExtResource("7_s8ipe")
+
+[node name="card0" type="Sprite2D" parent="."]
+position = Vector2(90, 403)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("5_igsfv")
+
+[node name="card01" type="Sprite2D" parent="card0"]
+z_index = 1
+position = Vector2(0, 106.667)
+script = ExtResource("5_igsfv")
+
+[node name="card02" type="Sprite2D" parent="card0"]
+z_index = 2
+position = Vector2(0, 200)
+script = ExtResource("5_igsfv")
+
+[node name="card03" type="Sprite2D" parent="card0"]
+z_index = 3
+position = Vector2(0, 300)
+script = ExtResource("5_igsfv")
+
+[node name="card04" type="Sprite2D" parent="card0"]
+z_index = 4
+position = Vector2(0, 403.333)
+script = ExtResource("5_igsfv")
+
+[node name="card05" type="Sprite2D" parent="card0"]
+z_index = 5
+position = Vector2(0, 500)
+script = ExtResource("5_igsfv")
+
+[node name="card06" type="Sprite2D" parent="card0"]
+z_index = 6
+position = Vector2(0, 600)
+script = ExtResource("5_igsfv")
+
+[node name="card07" type="Sprite2D" parent="card0"]
+z_index = 7
+position = Vector2(0, 700)
+script = ExtResource("5_igsfv")
+
+[node name="card08" type="Sprite2D" parent="card0"]
+z_index = 8
+position = Vector2(0, 800)
+script = ExtResource("5_igsfv")
+
+[node name="card09" type="Sprite2D" parent="card0"]
+z_index = 9
+position = Vector2(0, 900)
+script = ExtResource("5_igsfv")
+
+[node name="card10" type="Sprite2D" parent="card0"]
+z_index = 10
+position = Vector2(0, 1000)
+script = ExtResource("5_igsfv")
+
+[node name="card11" type="Sprite2D" parent="card0"]
+z_index = 11
+position = Vector2(0, 1100)
+script = ExtResource("5_igsfv")
+
+[node name="card12" type="Sprite2D" parent="card0"]
+z_index = 12
+position = Vector2(0, 1200)
+script = ExtResource("5_igsfv")
+
+[node name="card1" type="Sprite2D" parent="."]
+position = Vector2(250, 400)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("5_igsfv")
+
+[node name="card01" type="Sprite2D" parent="card1"]
+z_index = 1
+position = Vector2(0, 100)
+script = ExtResource("5_igsfv")
+
+[node name="card02" type="Sprite2D" parent="card1"]
+z_index = 2
+position = Vector2(0, 200)
+script = ExtResource("5_igsfv")
+
+[node name="card03" type="Sprite2D" parent="card1"]
+z_index = 3
+position = Vector2(0, 300)
+script = ExtResource("5_igsfv")
+
+[node name="card04" type="Sprite2D" parent="card1"]
+z_index = 4
+position = Vector2(0, 400)
+script = ExtResource("5_igsfv")
+
+[node name="card05" type="Sprite2D" parent="card1"]
+z_index = 5
+position = Vector2(0, 500)
+script = ExtResource("5_igsfv")
+
+[node name="card06" type="Sprite2D" parent="card1"]
+z_index = 6
+position = Vector2(0, 600)
+script = ExtResource("5_igsfv")
+
+[node name="card07" type="Sprite2D" parent="card1"]
+z_index = 7
+position = Vector2(0, 700)
+script = ExtResource("5_igsfv")
+
+[node name="card08" type="Sprite2D" parent="card1"]
+z_index = 8
+position = Vector2(0, 800)
+script = ExtResource("5_igsfv")
+
+[node name="card09" type="Sprite2D" parent="card1"]
+z_index = 9
+position = Vector2(0, 900)
+script = ExtResource("5_igsfv")
+
+[node name="card10" type="Sprite2D" parent="card1"]
+z_index = 10
+position = Vector2(0, 1000)
+script = ExtResource("5_igsfv")
+
+[node name="card11" type="Sprite2D" parent="card1"]
+z_index = 11
+position = Vector2(0, 1100)
+script = ExtResource("5_igsfv")
+
+[node name="card12" type="Sprite2D" parent="card1"]
+z_index = 12
+position = Vector2(0, 1200)
+script = ExtResource("5_igsfv")
+
+[node name="card2" type="Sprite2D" parent="."]
+position = Vector2(410, 400)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("5_igsfv")
+
+[node name="card01" type="Sprite2D" parent="card2"]
+z_index = 1
+position = Vector2(0, 100)
+script = ExtResource("5_igsfv")
+
+[node name="card02" type="Sprite2D" parent="card2"]
+z_index = 2
+position = Vector2(0, 200)
+script = ExtResource("5_igsfv")
+
+[node name="card03" type="Sprite2D" parent="card2"]
+z_index = 3
+position = Vector2(0, 300)
+script = ExtResource("5_igsfv")
+
+[node name="card04" type="Sprite2D" parent="card2"]
+z_index = 4
+position = Vector2(0, 400)
+script = ExtResource("5_igsfv")
+
+[node name="card05" type="Sprite2D" parent="card2"]
+z_index = 5
+position = Vector2(0, 500)
+script = ExtResource("5_igsfv")
+
+[node name="card06" type="Sprite2D" parent="card2"]
+z_index = 6
+position = Vector2(0, 600)
+script = ExtResource("5_igsfv")
+
+[node name="card07" type="Sprite2D" parent="card2"]
+z_index = 7
+position = Vector2(0, 700)
+script = ExtResource("5_igsfv")
+
+[node name="card08" type="Sprite2D" parent="card2"]
+z_index = 8
+position = Vector2(0, 800)
+script = ExtResource("5_igsfv")
+
+[node name="card09" type="Sprite2D" parent="card2"]
+z_index = 9
+position = Vector2(0, 900)
+script = ExtResource("5_igsfv")
+
+[node name="card10" type="Sprite2D" parent="card2"]
+z_index = 10
+position = Vector2(0, 1000)
+script = ExtResource("5_igsfv")
+
+[node name="card11" type="Sprite2D" parent="card2"]
+z_index = 11
+position = Vector2(0, 1100)
+script = ExtResource("5_igsfv")
+
+[node name="card12" type="Sprite2D" parent="card2"]
+z_index = 12
+position = Vector2(0, 1200)
+script = ExtResource("5_igsfv")
+
+[node name="card3" type="Sprite2D" parent="."]
+position = Vector2(570, 400)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("5_igsfv")
+
+[node name="card01" type="Sprite2D" parent="card3"]
+z_index = 1
+position = Vector2(0, 100)
+script = ExtResource("5_igsfv")
+
+[node name="card02" type="Sprite2D" parent="card3"]
+z_index = 2
+position = Vector2(0, 200)
+script = ExtResource("5_igsfv")
+
+[node name="card03" type="Sprite2D" parent="card3"]
+z_index = 3
+position = Vector2(0, 300)
+script = ExtResource("5_igsfv")
+
+[node name="card04" type="Sprite2D" parent="card3"]
+z_index = 4
+position = Vector2(0, 400)
+script = ExtResource("5_igsfv")
+
+[node name="card05" type="Sprite2D" parent="card3"]
+z_index = 5
+position = Vector2(0, 500)
+script = ExtResource("5_igsfv")
+
+[node name="card06" type="Sprite2D" parent="card3"]
+z_index = 6
+position = Vector2(0, 600)
+script = ExtResource("5_igsfv")
+
+[node name="card07" type="Sprite2D" parent="card3"]
+z_index = 7
+position = Vector2(0, 700)
+script = ExtResource("5_igsfv")
+
+[node name="card08" type="Sprite2D" parent="card3"]
+z_index = 8
+position = Vector2(0, 800)
+script = ExtResource("5_igsfv")
+
+[node name="card09" type="Sprite2D" parent="card3"]
+z_index = 9
+position = Vector2(0, 900)
+script = ExtResource("5_igsfv")
+
+[node name="card10" type="Sprite2D" parent="card3"]
+z_index = 10
+position = Vector2(0, 1000)
+script = ExtResource("5_igsfv")
+
+[node name="card11" type="Sprite2D" parent="card3"]
+z_index = 11
+position = Vector2(0, 1100)
+script = ExtResource("5_igsfv")
+
+[node name="card12" type="Sprite2D" parent="card3"]
+z_index = 12
+position = Vector2(0, 1200)
+script = ExtResource("5_igsfv")
+
+[node name="card4" type="Sprite2D" parent="."]
+position = Vector2(730, 400)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("5_igsfv")
+
+[node name="card01" type="Sprite2D" parent="card4"]
+z_index = 1
+position = Vector2(0, 100)
+script = ExtResource("5_igsfv")
+
+[node name="card02" type="Sprite2D" parent="card4"]
+z_index = 2
+position = Vector2(0, 200)
+script = ExtResource("5_igsfv")
+
+[node name="card03" type="Sprite2D" parent="card4"]
+z_index = 3
+position = Vector2(0, 300)
+script = ExtResource("5_igsfv")
+
+[node name="card04" type="Sprite2D" parent="card4"]
+z_index = 4
+position = Vector2(0, 400)
+script = ExtResource("5_igsfv")
+
+[node name="card05" type="Sprite2D" parent="card4"]
+z_index = 5
+position = Vector2(0, 500)
+script = ExtResource("5_igsfv")
+
+[node name="card06" type="Sprite2D" parent="card4"]
+z_index = 6
+position = Vector2(0, 600)
+script = ExtResource("5_igsfv")
+
+[node name="card07" type="Sprite2D" parent="card4"]
+z_index = 7
+position = Vector2(0, 700)
+script = ExtResource("5_igsfv")
+
+[node name="card08" type="Sprite2D" parent="card4"]
+z_index = 8
+position = Vector2(0, 800)
+script = ExtResource("5_igsfv")
+
+[node name="card09" type="Sprite2D" parent="card4"]
+z_index = 9
+position = Vector2(0, 900)
+script = ExtResource("5_igsfv")
+
+[node name="card10" type="Sprite2D" parent="card4"]
+z_index = 10
+position = Vector2(0, 1000)
+script = ExtResource("5_igsfv")
+
+[node name="card11" type="Sprite2D" parent="card4"]
+z_index = 11
+position = Vector2(0, 1100)
+script = ExtResource("5_igsfv")
+
+[node name="card12" type="Sprite2D" parent="card4"]
+z_index = 12
+position = Vector2(0, 1200)
+script = ExtResource("5_igsfv")
+
+[node name="card5" type="Sprite2D" parent="."]
+position = Vector2(890, 400)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("5_igsfv")
+
+[node name="card01" type="Sprite2D" parent="card5"]
+z_index = 1
+position = Vector2(0, 100)
+script = ExtResource("5_igsfv")
+
+[node name="card02" type="Sprite2D" parent="card5"]
+z_index = 2
+position = Vector2(0, 200)
+script = ExtResource("5_igsfv")
+
+[node name="card03" type="Sprite2D" parent="card5"]
+z_index = 3
+position = Vector2(0, 300)
+script = ExtResource("5_igsfv")
+
+[node name="card04" type="Sprite2D" parent="card5"]
+z_index = 4
+position = Vector2(0, 400)
+script = ExtResource("5_igsfv")
+
+[node name="card05" type="Sprite2D" parent="card5"]
+z_index = 5
+position = Vector2(0, 500)
+script = ExtResource("5_igsfv")
+
+[node name="card06" type="Sprite2D" parent="card5"]
+z_index = 6
+position = Vector2(0, 600)
+script = ExtResource("5_igsfv")
+
+[node name="card07" type="Sprite2D" parent="card5"]
+z_index = 7
+position = Vector2(0, 700)
+script = ExtResource("5_igsfv")
+
+[node name="card08" type="Sprite2D" parent="card5"]
+z_index = 8
+position = Vector2(0, 800)
+script = ExtResource("5_igsfv")
+
+[node name="card09" type="Sprite2D" parent="card5"]
+z_index = 9
+position = Vector2(0, 900)
+script = ExtResource("5_igsfv")
+
+[node name="card10" type="Sprite2D" parent="card5"]
+z_index = 10
+position = Vector2(0, 1000)
+script = ExtResource("5_igsfv")
+
+[node name="card11" type="Sprite2D" parent="card5"]
+z_index = 11
+position = Vector2(0, 1100)
+script = ExtResource("5_igsfv")
+
+[node name="card12" type="Sprite2D" parent="card5"]
+z_index = 12
+position = Vector2(0, 1200)
+script = ExtResource("5_igsfv")
+
+[node name="card6" type="Sprite2D" parent="."]
+position = Vector2(1050, 400)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("5_igsfv")
+
+[node name="card01" type="Sprite2D" parent="card6"]
+z_index = 1
+position = Vector2(0, 100)
+script = ExtResource("5_igsfv")
+
+[node name="card02" type="Sprite2D" parent="card6"]
+z_index = 2
+position = Vector2(0, 200)
+script = ExtResource("5_igsfv")
+
+[node name="card03" type="Sprite2D" parent="card6"]
+z_index = 3
+position = Vector2(0, 300)
+script = ExtResource("5_igsfv")
+
+[node name="card04" type="Sprite2D" parent="card6"]
+z_index = 4
+position = Vector2(0, 400)
+script = ExtResource("5_igsfv")
+
+[node name="card05" type="Sprite2D" parent="card6"]
+z_index = 5
+position = Vector2(0, 500)
+script = ExtResource("5_igsfv")
+
+[node name="card06" type="Sprite2D" parent="card6"]
+z_index = 6
+position = Vector2(0, 600)
+script = ExtResource("5_igsfv")
+
+[node name="card07" type="Sprite2D" parent="card6"]
+z_index = 7
+position = Vector2(0, 700)
+script = ExtResource("5_igsfv")
+
+[node name="card08" type="Sprite2D" parent="card6"]
+z_index = 8
+position = Vector2(0, 800)
+script = ExtResource("5_igsfv")
+
+[node name="card09" type="Sprite2D" parent="card6"]
+z_index = 9
+position = Vector2(0, 900)
+script = ExtResource("5_igsfv")
+
+[node name="card10" type="Sprite2D" parent="card6"]
+z_index = 10
+position = Vector2(0, 1000)
+script = ExtResource("5_igsfv")
+
+[node name="card11" type="Sprite2D" parent="card6"]
+z_index = 11
+position = Vector2(0, 1100)
+script = ExtResource("5_igsfv")
+
+[node name="card12" type="Sprite2D" parent="card6"]
+z_index = 12
+position = Vector2(0, 1200)
+script = ExtResource("5_igsfv")
+
+[connection signal="board_setup_finished" from="." to="deck" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="open_pile" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="heart_pile" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="spade_pile" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="diamond_pile" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="club_pile" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0/card01" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0/card02" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0/card03" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0/card04" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0/card05" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0/card06" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0/card07" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0/card08" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0/card09" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0/card10" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0/card11" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card0/card12" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1/card01" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1/card02" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1/card03" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1/card04" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1/card05" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1/card06" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1/card07" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1/card08" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1/card09" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1/card10" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1/card11" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card1/card12" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2/card01" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2/card02" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2/card03" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2/card04" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2/card05" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2/card06" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2/card07" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2/card08" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2/card09" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2/card10" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2/card11" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card2/card12" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3/card01" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3/card02" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3/card03" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3/card04" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3/card05" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3/card06" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3/card07" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3/card08" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3/card09" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3/card10" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3/card11" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card3/card12" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4/card01" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4/card02" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4/card03" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4/card04" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4/card05" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4/card06" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4/card07" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4/card08" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4/card09" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4/card10" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4/card11" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card4/card12" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5/card01" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5/card02" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5/card03" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5/card04" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5/card05" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5/card06" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5/card07" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5/card08" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5/card09" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5/card10" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5/card11" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card5/card12" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6/card01" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6/card02" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6/card03" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6/card04" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6/card05" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6/card06" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6/card07" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6/card08" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6/card09" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6/card10" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6/card11" method="_on_board_board_setup_finished"]
+[connection signal="board_setup_finished" from="." to="card6/card12" method="_on_board_board_setup_finished"]
+[connection signal="game_over" from="." to="Button" method="_on_board_game_over"]
+[connection signal="game_started" from="." to="Button" method="_on_board_game_started"]
+[connection signal="next_deck_card" from="deck" to="open_pile" method="_on_deck_next_deck_card"]
+[connection signal="pressed" from="new_game_button" to="." method="_on_new_game_button_pressed"]
